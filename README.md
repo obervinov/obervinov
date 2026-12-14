@@ -34,7 +34,7 @@
 #### Merged code
 
 <details>
-<summary><b><a href="https://github.com/eitchtee/WYGIWYH">eitchtee/WYGIWYH</a></b> — ★ 914 · 10 commits · 1 issue</summary>
+<summary><b><a href="https://github.com/eitchtee/WYGIWYH">eitchtee/WYGIWYH</a></b> — ★ 913 · 10 commits · 1 issue</summary>
 
 - 🐛 [It seems that Synth is no longer suitable for personal use](https://github.com/eitchtee/WYGIWYH/issues/292)
 - 📝 [10 commits](https://github.com/eitchtee/WYGIWYH/commits?author=obervinov)
@@ -47,9 +47,8 @@
 </details>
 
 <details>
-<summary><b><a href="https://github.com/getnora-io/nora">getnora-io/nora</a></b> — ★ 430 · 1 commit · 1 PR</summary>
+<summary><b><a href="https://github.com/getnora-io/nora">getnora-io/nora</a></b> — ★ 448 · 1 commit</summary>
 
-- 🔃 [fix(deps): update webpki-roots 1.0.9 -> 1.0.11 (drops the distrusted emSign roots)](https://github.com/getnora-io/nora/pull/1171)
 - 📝 [1 commit](https://github.com/getnora-io/nora/commits?author=obervinov)
 </details>
 
@@ -62,7 +61,7 @@
 </details>
 
 <details>
-<summary><b><a href="https://github.com/cloudposse/terraform-aws-backup">cloudposse/terraform-aws-backup</a></b> — ★ 118 · 1 commit · 1 PR · 1 issue</summary>
+<summary><b><a href="https://github.com/cloudposse/terraform-aws-backup">cloudposse/terraform-aws-backup</a></b> — ★ 119 · 1 commit · 1 PR · 1 issue</summary>
 
 - 🔀 [Support for additional policy for creating reserial copies of S3 buckets](https://github.com/cloudposse/terraform-aws-backup/pull/89)
 - 🐛 [The module does not work with S3 buckets](https://github.com/cloudposse/terraform-aws-backup/issues/88)
@@ -93,6 +92,12 @@
 #### Issues & open PRs
 
 <details>
+<summary><b><a href="https://github.com/envoyproxy/envoy">envoyproxy/envoy</a></b> — ★ 29.4k · 1 issue</summary>
+
+- 🐛 [ext_proc STREAMED followed by ext_authz: upstream receives empty request body (regression in 1.40)](https://github.com/envoyproxy/envoy/issues/50010)
+</details>
+
+<details>
 <summary><b><a href="https://github.com/argoproj/argo-cd">argoproj/argo-cd</a></b> — ★ 24.8k · 1 issue</summary>
 
 - 🐛 [Failed to unmarshal "config.yaml": <nil>](https://github.com/argoproj/argo-cd/issues/21934)
@@ -119,7 +124,7 @@
 </details>
 
 <details>
-<summary><b><a href="https://github.com/subzeroid/instagrapi">subzeroid/instagrapi</a></b> — ★ 7.2k · 1 issue</summary>
+<summary><b><a href="https://github.com/subzeroid/instagrapi">subzeroid/instagrapi</a></b> — ★ 7.3k · 1 issue</summary>
 
 - 🐛 [\[BUG\] The `set_settings()` method ignores the `country` key when setting settings from the dictionary ](https://github.com/subzeroid/instagrapi/issues/2065)
 </details>
